@@ -526,6 +526,22 @@
   "ck": "2026-12-27"
  },
  {
+  "id": "picklers-social-0130",
+  "n": "PICKLERS SOCIAL (입문자 혼복 소셜)",
+  "s": "2027-01-30",
+  "t": "14:00~17:00",
+  "r": "미정",
+  "v": "장소 미정",
+  "o": "Picklers",
+  "fee": "1인 35,000원 (예정)",
+  "u": "https://docs.google.com/forms/d/e/1FAIpQLSdl2mLEBw5OVBRHKAFiKGWGinNylaV28vYwYaZ71UFgVb_jfA/viewform",
+  "k": [
+   "혼합복식"
+  ],
+  "c": "피클볼이 처음이거나 구력 3개월 미만인 20~30대. 남성 8명, 여성 8명을 따로 마감해요. 50분 코칭 뒤 파트너를 바꿔 가며 경기해요. 혼자 신청할 수 있고, 장소는 확정되는 대로 알려 드려요",
+  "ck": "2027-01-02"
+ },
+ {
   "id": "pnr-0213",
   "n": "2027 PnR CUP",
   "s": "2027-02-13",
@@ -537,6 +553,20 @@
   "c": "장소와 접수 일정은 확정되는 대로 공지돼요",
   "dp": "y",
   "ck": "2026-12-26"
+ },
+ {
+  "id": "picklers-rookie-day-0213",
+  "n": "PICKLERS ROOKIE DAY",
+  "s": "2027-02-13",
+  "t": "09:30~17:00",
+  "r": "미정",
+  "v": "장소 미정",
+  "o": "Picklers",
+  "fee": "1부 45,000원, 2부 40,000원, 1·2부 모두 75,000원 (1인)",
+  "u": "https://docs.google.com/forms/d/e/1FAIpQLSf2IWrCoJgyBwyn1psHR86NZpylBvytqnhmbGzdIjld-giQlw/viewform",
+  "k": [],
+  "c": "1부는 피클볼이 처음인 분을 위한 클리닉, 2부는 구력 6개월 미만이고 DUPR이 없거나 2.5 이하인 입문자 리그예요. 혼자 신청할 수 있고, 장소는 서울·경기 실내로 확정되는 대로 알려 드려요",
+  "ck": "2027-01-02"
  },
  {
   "id": "ppa-gapyeong-2027",
